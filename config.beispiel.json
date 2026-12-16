@@ -1,0 +1,36 @@
+{
+  "web": {
+    "port": 8095
+  },
+  "wallbox": {
+    "host": "",
+    "port": 502,
+    "profil": "auto",
+    "unit_station": -1,
+    "unit_stecker": -1,
+    "intervall_s": 10,
+    "timeout_s": 10,
+    "max_kw": 11.0
+  },
+  "ocpp": {
+    "aktiv": false,
+    "port": 8887,
+    "erlaubte_ip": "",
+    "freigeben": true,
+    "messwerte_einstellen": true,
+    "intervall_s": 10
+  },
+  "mqtt": {
+    "aktiv": false,
+    "host": "",
+    "port": 1883,
+    "benutzer": "",
+    "passwort": "",
+    "basis_topic": "huawei_wallbox",
+    "client_id": "huawei-wallbox-dashboard",
+    "retain": true,
+    "nur_aenderungen": false,
+    "erzwingen_s": 300,
+    "ausgeschlossen": []
+  }
+}

@@ -1,0 +1,11 @@
+config.json
+daten/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+offline_build_kit/offline_pakete/
+offline_build_kit/venv/
+offline_build_kit/fertige_exe/
+offline_build_kit/paketliste.txt

@@ -1,0 +1,24 @@
+# systemd-Dienst für Huawei-Wallbox-Dashboard-MK1 (Raspberry Pi, Debian, Ubuntu)
+#
+#   sudo cp tools/linux/huawei-wallbox-dashboard.service /etc/systemd/system/
+#   (Pfad unter WorkingDirectory/ExecStart und User anpassen)
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now huawei-wallbox-dashboard
+#   journalctl -u huawei-wallbox-dashboard -f
+
+[Unit]
+Description=Huawei-Wallbox-Dashboard-MK1 (Wallbox: Webseite und MQTT)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/opt/Huawei-Wallbox-Dashboard-MK1
+ExecStart=/usr/bin/python3 /opt/Huawei-Wallbox-Dashboard-MK1/app.py
+Restart=always
+RestartSec=10
+Environment=PYTHONIOENCODING=utf-8
+
+[Install]
+WantedBy=multi-user.target
